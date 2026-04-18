@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.dialect: org.hibernate.dialect.PostgreSQLDialect
+
+firebase:
+  project-id: ${FIREBASE_PROJECT_ID}
+
+server:
+  port: ${PORT:8080}
+
+cors:
+  allowed-origins: https://calorie-ai.pages.dev,http://localhost:5173

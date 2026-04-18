@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.wrangler/
+target/
+*.log
+.DS_Store
+.idea/
+.vscode/
